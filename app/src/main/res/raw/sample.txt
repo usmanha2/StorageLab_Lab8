@@ -1,0 +1,3 @@
+Baris pertama dari raw
+Baris kedua dari raw
+Baris ketiga dari raw

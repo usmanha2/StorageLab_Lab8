@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <ImageView
+        android:id="@+id/ivPreview"
+        android:layout_width="160dp"
+        android:layout_height="160dp"
+        android:layout_gravity="center_horizontal"
+        android:background="#E0E0E0"
+        android:scaleType="centerCrop"
+        android:contentDescription="Image Preview" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:orientation="horizontal">
+        <Button android:id="@+id/btnSaveMedia" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Save Image" />
+        <Button android:id="@+id/btnQueryMedia" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="List Images" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <Button android:id="@+id/btnPickSingle" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Pick Photo" />
+        <Button android:id="@+id/btnPickMulti" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Pick Multi (3)" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <Button android:id="@+id/btnSafCreate" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="SAF Create" />
+        <Button android:id="@+id/btnSafOpen" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="SAF Open" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="8dp">
+        <TextView
+            android:id="@+id/tvOutput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textIsSelectable="true" />
+    </ScrollView>
+</LinearLayout>

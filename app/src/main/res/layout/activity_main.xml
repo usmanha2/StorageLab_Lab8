@@ -1,0 +1,23 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <Button android:id="@+id/btnTask2" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Task 2: Internal &amp; External Files" />
+        <Button android:id="@+id/btnTask3" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Task 3: Photo Picker, SAF &amp; MediaStore" />
+        <Button android:id="@+id/btnTask4" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Task 4: SharedPreferences" />
+        <Button android:id="@+id/btnTask5" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Task 5: Jetpack DataStore" />
+        <Button android:id="@+id/btnTask6" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Task 6: SQLite Basics" />
+        <Button android:id="@+id/btnTask7" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Task 7: SQLiteOpenHelper &amp; CRUD" />
+        <Button android:id="@+id/btnTask8" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Task 8: Cursor" />
+        <Button android:id="@+id/btnTask9" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Task 9: Import .sql File" />
+        <Button android:id="@+id/btnTask10" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Task 10: Room Database" />
+        <Button android:id="@+id/btnTask11" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Task 11: Mini Project (CampusNotes)" />
+    </LinearLayout>
+</ScrollView>

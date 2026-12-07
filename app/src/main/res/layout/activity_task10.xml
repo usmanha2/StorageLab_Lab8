@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <CheckBox
+        android:id="@+id/cbRequireNetwork"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:checked="true"
+        android:text="Constraint: Require Connected Network" />
+
+    <CheckBox
+        android:id="@+id/cbRequireCharging"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Constraint: Require Charging" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:orientation="horizontal">
+        <Button android:id="@+id/btnOneTimeSync" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="One-Time Sync" />
+        <Button android:id="@+id/btnRetryTest" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Test Retry" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <Button android:id="@+id/btnPeriodicSync" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Start Periodic (15m)" />
+        <Button android:id="@+id/btnCancelPeriodic" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Cancel Periodic" />
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnReadSyncLog"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Read sync_history.log" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="8dp">
+        <TextView
+            android:id="@+id/tvOutput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:fontFamily="monospace"
+            android:textIsSelectable="true" />
+    </ScrollView>
+</LinearLayout>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/etUsername"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Username (String)"
+        android:inputType="text" />
+
+    <EditText
+        android:id="@+id/etLaunchCount"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Counter / Age (Int)"
+        android:inputType="number" />
+
+    <CheckBox
+        android:id="@+id/cbDarkMode"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Dark Mode Enabled (Boolean)" />
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="SharedPreferences (XML)"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <Button android:id="@+id/btnSpSave" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="SP Save" />
+        <Button android:id="@+id/btnSpLoad" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="SP Load" />
+        <Button android:id="@+id/btnSpClear" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="SP Clear" />
+    </LinearLayout>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"
+        android:text="Jetpack Preferences DataStore (Proto/Async)"
+        android:textStyle="bold" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <Button android:id="@+id/btnDsSave" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="DS Save" />
+        <Button android:id="@+id/btnDsIncrement" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="DS +1 Count" />
+        <Button android:id="@+id/btnDsClear" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="DS Clear" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="8dp">
+        <TextView
+            android:id="@+id/tvOutput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textIsSelectable="true" />
+    </ScrollView>
+</LinearLayout>

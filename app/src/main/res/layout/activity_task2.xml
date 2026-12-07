@@ -1,0 +1,57 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/task2"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/etFileName"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="File name (e.g., mynote.txt - for Make phase)" />
+
+    <EditText
+        android:id="@+id/etInput"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Enter text content" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <Button android:id="@+id/btnWrite" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Write" />
+        <Button android:id="@+id/btnRead" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Read" />
+        <Button android:id="@+id/btnInfo" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Info" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <Button android:id="@+id/btnCache" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Cache" />
+        <Button android:id="@+id/btnExternal" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="External" />
+        <Button android:id="@+id/btnRaw" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Raw" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <Button android:id="@+id/btnSaveNamed" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Save Named" />
+        <Button android:id="@+id/btnList" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="List" />
+        <Button android:id="@+id/btnDelete" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Delete" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1">
+        <TextView
+            android:id="@+id/tvOutput"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:textIsSelectable="true" />
+    </ScrollView>
+</LinearLayout>
